@@ -1,0 +1,1322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Nova Care – Counselling & Therapy</title>
+<!-- OG Meta Tags -->
+<meta name="description" content="Nova Care is a professional counselling and therapy practice offering marriage counselling, mental health therapy, grief support, family therapy, anxiety & depression treatment, and trauma therapy — online and in-person."/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Nova Care – Counselling & Therapy"/>
+<meta property="og:description" content="A safe, compassionate space for healing, growth, and transformation. Professional therapy online and in-person across Nigeria and beyond."/>
+<meta property="og:image" content="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=1200&q=80"/>
+<meta property="og:url" content="https://novacare.ng"/>
+<meta property="og:site_name" content="Nova Care"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Nova Care – Counselling & Therapy"/>
+<meta name="twitter:description" content="Professional counselling and therapy — online & in-person. Marriage, mental health, grief, family, anxiety & trauma."/>
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=1200&q=80"/>
+<meta name="theme-color" content="#7c5cbf"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<style>
+:root{
+  --lav:#9b8ec4;
+  --lav2:#c8b8e8;
+  --lav-soft:#f4f0fc;
+  --lav-mid:#b3a2d8;
+  --accent:#7c5cbf;
+  --accent2:#6a4aaa;
+  --gold:#c9a96e;
+  --gold2:#e8c98a;
+  --dark:#1e1828;
+  --dark2:#2d2438;
+  --mid:#5a4f6e;
+  --light:#8b7fa8;
+  --white:#ffffff;
+  --offwhite:#faf8ff;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Jost',sans-serif;background:var(--white);color:var(--dark2);overflow-x:hidden;}
+
+/* ══ SCROLLBAR ══ */
+::-webkit-scrollbar{width:6px;}
+::-webkit-scrollbar-track{background:var(--lav-soft);}
+::-webkit-scrollbar-thumb{background:var(--lav-mid);border-radius:3px;}
+
+/* ══ NAV ══ */
+nav{position:fixed;top:0;width:100%;z-index:200;padding:0 4%;height:72px;display:flex;align-items:center;justify-content:space-between;gap:1rem;background:rgba(255,255,255,0.97);backdrop-filter:blur(16px);border-bottom:1px solid rgba(155,142,196,0.12);transition:box-shadow .3s;overflow:hidden;}
+nav.scrolled{box-shadow:0 4px 40px rgba(100,80,150,0.09);}
+.logo{font-family:'Playfair Display',serif;font-size:1.45rem;font-weight:700;color:var(--accent);text-decoration:none;letter-spacing:.01em;white-space:nowrap;flex-shrink:0;}
+.logo span{color:var(--gold);}
+.nav-links{display:flex;gap:1.4rem;list-style:none;flex-shrink:1;min-width:0;}
+.nav-links a{text-decoration:none;font-size:.78rem;font-weight:500;color:var(--mid);letter-spacing:.03em;text-transform:uppercase;transition:color .2s;position:relative;white-space:nowrap;}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1.5px;background:var(--accent);transition:width .3s;}
+.nav-links a:hover{color:var(--accent);}
+.nav-links a:hover::after{width:100%;}
+.nav-cta{background:var(--accent);color:#fff;padding:.52rem 1.1rem;border-radius:50px;font-size:.76rem;font-weight:600;text-decoration:none;letter-spacing:.02em;transition:all .2s;box-shadow:0 4px 18px rgba(124,92,191,.28);white-space:nowrap;flex-shrink:0;}
+.nav-cta:hover{background:var(--accent2);transform:translateY(-1px);box-shadow:0 8px 28px rgba(124,92,191,.38);}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px;flex-shrink:0;}
+.hamburger span{width:22px;height:2px;background:var(--accent);border-radius:2px;transition:.3s;display:block;}
+.mobile-menu{display:none;position:fixed;top:72px;left:0;width:100%;background:rgba(255,255,255,.98);backdrop-filter:blur(16px);padding:1.5rem 6%;flex-direction:column;gap:0;z-index:199;border-bottom:1px solid var(--lav-soft);}
+.mobile-menu.open{display:flex;animation:slideDown .3s ease;}
+.mobile-menu a{text-decoration:none;color:var(--mid);font-size:.95rem;font-weight:500;padding:.9rem 0;border-bottom:1px solid var(--lav-soft);letter-spacing:.03em;}
+.mobile-menu a:last-child{border:none;}
+
+/* ══ SECTIONS ══ */
+section{display:none;}
+section.active{display:block;}
+
+/* ══ SHARED ══ */
+.section-tag{font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:.7rem;display:flex;align-items:center;gap:.5rem;}
+.section-tag::before{content:'';width:28px;height:1.5px;background:var(--gold);}
+.section-heading{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,3.2vw,2.9rem);font-weight:600;line-height:1.18;color:var(--dark2);}
+.section-heading em{font-style:italic;color:var(--accent);}
+.section-sub{font-size:.95rem;color:var(--light);line-height:1.78;font-weight:300;max-width:560px;}
+.btn-primary{display:inline-flex;align-items:center;gap:.5rem;background:var(--accent);color:#fff;padding:.88rem 2rem;border-radius:50px;font-size:.88rem;font-weight:600;text-decoration:none;border:none;cursor:pointer;transition:all .25s;box-shadow:0 8px 24px rgba(124,92,191,.28);letter-spacing:.02em;}
+.btn-primary:hover{background:var(--accent2);transform:translateY(-2px);box-shadow:0 14px 36px rgba(124,92,191,.38);}
+.btn-outline{display:inline-flex;align-items:center;gap:.5rem;border:1.5px solid var(--lav);color:var(--accent);padding:.88rem 2rem;border-radius:50px;font-size:.88rem;font-weight:600;text-decoration:none;background:transparent;cursor:pointer;transition:all .25s;letter-spacing:.02em;}
+.btn-outline:hover{background:var(--lav-soft);border-color:var(--accent);}
+
+/* ══ HOME PAGE ══ */
+/* Hero */
+.hero{min-height:100vh;background:linear-gradient(150deg,#f7f3fd 0%,#ede6f8 45%,#e0d4f5 100%);display:flex;align-items:center;padding:100px 6% 60px;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(155,142,196,.22) 0%,transparent 68%);top:-180px;right:-120px;pointer-events:none;}
+.hero::after{content:'';position:absolute;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(201,169,110,.13) 0%,transparent 70%);bottom:-80px;left:8%;pointer-events:none;}
+.hero-inner{display:flex;align-items:center;gap:6%;width:100%;max-width:1200px;margin:0 auto;}
+.hero-text{flex:1;z-index:1;animation:fadeUp .9s ease both;}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(124,92,191,.1);border:1px solid rgba(124,92,191,.2);color:var(--accent);padding:.42rem 1.1rem;border-radius:50px;font-size:.74rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;margin-bottom:1.6rem;}
+.hero-badge i{font-size:.6rem;color:var(--gold);}
+.hero-text h1{font-family:'Playfair Display',serif;font-size:clamp(2.6rem,4.5vw,4rem);font-weight:700;line-height:1.12;color:var(--dark2);margin-bottom:1.4rem;}
+.hero-text h1 em{font-style:italic;color:var(--accent);}
+.hero-text p{font-size:1rem;color:var(--mid);line-height:1.8;font-weight:300;margin-bottom:2.2rem;max-width:480px;}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:3rem;}
+.hero-stats{display:flex;gap:2.8rem;flex-wrap:wrap;}
+.stat-item .num{font-family:'Playfair Display',serif;font-size:2.3rem;font-weight:700;color:var(--accent);line-height:1;}
+.stat-item .lbl{font-size:.75rem;color:var(--light);margin-top:.25rem;font-weight:400;}
+.stat-divider{width:1px;background:rgba(155,142,196,.3);height:48px;align-self:center;}
+.hero-img-wrap{flex:0 0 44%;max-width:44%;position:relative;animation:fadeRight 1s ease .2s both;}
+.hero-img-wrap img{width:100%;border-radius:32% 68% 40% 60%/44% 36% 64% 56%;box-shadow:0 30px 80px rgba(100,80,150,.22);display:block;}
+.hero-float-card{position:absolute;bottom:20px;left:-30px;background:var(--white);border-radius:18px;padding:1rem 1.4rem;box-shadow:0 12px 40px rgba(100,80,150,.18);display:flex;align-items:center;gap:.8rem;animation:float 4s ease-in-out infinite;}
+.hero-float-card .icon{width:40px;height:40px;background:var(--lav-soft);border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--accent);font-size:1.1rem;}
+.hero-float-card .txt .t1{font-size:.82rem;font-weight:600;color:var(--dark2);}
+.hero-float-card .txt .t2{font-size:.72rem;color:var(--light);}
+@keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-8px);}}
+
+/* Who we help */
+.who-help{padding:90px 6%;background:var(--white);}
+.who-help-inner{max-width:1100px;margin:0 auto;}
+.who-help .header{text-align:center;margin-bottom:3.5rem;}
+.who-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8rem;}
+.who-card{border-radius:28px;overflow:hidden;position:relative;aspect-ratio:3/4;cursor:pointer;transition:transform .35s;}
+.who-card:hover{transform:translateY(-8px);}
+.who-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s;}
+.who-card:hover img{transform:scale(1.05);}
+.who-card-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(30,24,40,.85) 0%,rgba(30,24,40,.1) 60%,transparent 100%);}
+.who-card-body{position:absolute;bottom:0;left:0;right:0;padding:1.8rem;}
+.who-card-body h3{font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:600;color:var(--white);margin-bottom:.4rem;}
+.who-card-body p{font-size:.82rem;color:rgba(255,255,255,.7);line-height:1.6;font-weight:300;}
+.who-card-icon{position:absolute;top:1.5rem;right:1.5rem;width:40px;height:40px;background:rgba(255,255,255,.15);backdrop-filter:blur(8px);border-radius:12px;display:flex;align-items:center;justify-content:center;color:var(--gold);}
+
+/* How it works */
+.how-it-works{padding:90px 6%;background:linear-gradient(135deg,#2d2438 0%,#3d2f54 100%);}
+.how-inner{max-width:1100px;margin:0 auto;}
+.how-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-top:3.5rem;position:relative;}
+.how-steps::before{content:'';position:absolute;top:36px;left:12%;right:12%;height:2px;background:linear-gradient(to right,rgba(155,142,196,.3),rgba(155,142,196,.7));z-index:0;}
+.step-card{text-align:center;position:relative;z-index:1;}
+.step-num{width:72px;height:72px;border-radius:50%;background:rgba(255,255,255,.07);border:2px solid rgba(155,142,196,.4);display:flex;align-items:center;justify-content:center;margin:0 auto 1.3rem;font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:700;color:var(--lav2);box-shadow:0 8px 24px rgba(0,0,0,.2);transition:all .3s;}
+.step-card:hover .step-num{background:var(--accent);color:#fff;border-color:var(--accent);transform:scale(1.1);}
+.step-card h4{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:600;color:var(--white);margin-bottom:.5rem;}
+.step-card p{font-size:.82rem;color:rgba(255,255,255,.5);line-height:1.65;font-weight:300;}
+.how-it-works .section-heading{color:var(--white);}
+.how-it-works .section-sub{color:rgba(255,255,255,.5);}
+
+/* Services preview */
+.services-preview{padding:90px 6%;background:var(--lav-soft);}
+.serv-prev-inner{max-width:1100px;margin:0 auto;}
+.serv-prev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem;}
+.serv-prev-card{background:var(--white);border-radius:22px;padding:1.8rem;border:1px solid rgba(155,142,196,.15);transition:all .3s;cursor:pointer;box-shadow:0 2px 12px rgba(124,92,191,.06);}
+.serv-prev-card:hover{background:var(--accent);transform:translateY(-5px);box-shadow:0 16px 48px rgba(124,92,191,.25);}
+.serv-prev-card:hover *{color:#fff!important;}
+.serv-prev-card:hover .serv-icon{background:rgba(255,255,255,.2);}
+.serv-icon{width:48px;height:48px;border-radius:14px;background:var(--lav-soft);display:flex;align-items:center;justify-content:center;margin-bottom:1.1rem;color:var(--accent);font-size:1.2rem;transition:all .3s;}
+.serv-prev-card h4{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:600;color:var(--dark2);margin-bottom:.5rem;transition:.3s;}
+.serv-prev-card p{font-size:.82rem;color:var(--light);line-height:1.65;font-weight:300;transition:.3s;}
+.serv-prev-more{text-align:center;margin-top:2.5rem;}
+
+/* Quote */
+.quote-section{padding:90px 6%;background:linear-gradient(135deg,#c9a96e 0%,#b8943a 50%,#9a7a28 100%);position:relative;overflow:hidden;}
+.quote-section::before{content:'';position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.1) 0%,transparent 70%);top:-100px;right:-100px;}
+.quote-inner{max-width:800px;margin:0 auto;text-align:center;position:relative;z-index:1;}
+.quote-mark{font-family:'Playfair Display',serif;font-size:8rem;color:rgba(255,255,255,.25);line-height:.6;margin-bottom:1rem;}
+.quote-inner blockquote{font-family:'Playfair Display',serif;font-size:clamp(1.4rem,2.5vw,2.1rem);font-style:italic;color:var(--white);line-height:1.5;font-weight:400;}
+.quote-inner cite{display:block;margin-top:1.5rem;font-size:.82rem;color:rgba(255,255,255,.7);font-style:normal;letter-spacing:.08em;text-transform:uppercase;}
+
+/* Confidentiality banner */
+.confidentiality{padding:60px 6%;background:var(--white);border-top:1px solid rgba(155,142,196,.1);}
+.conf-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:3rem;flex-wrap:wrap;}
+.conf-icon-wrap{flex:0 0 80px;width:80px;height:80px;background:var(--accent);border-radius:24px;display:flex;align-items:center;justify-content:center;font-size:2rem;color:#fff;box-shadow:0 10px 30px rgba(124,92,191,.3);}
+.conf-text{flex:1;min-width:260px;}
+.conf-text h3{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:600;color:var(--dark2);margin-bottom:.6rem;}
+.conf-text p{font-size:.9rem;color:var(--mid);line-height:1.75;font-weight:300;}
+.conf-pills{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+.conf-pill{background:var(--lav-soft);border:1px solid var(--lav);color:var(--accent);padding:.35rem .9rem;border-radius:50px;font-size:.76rem;font-weight:500;}
+
+/* Mini testimonials */
+.mini-testis{padding:80px 6%;background:linear-gradient(180deg,#f0eafa 0%,var(--white) 100%);}
+.mini-t-inner{max-width:1100px;margin:0 auto;}
+.mini-t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem;}
+.mini-t-card{border-left:3px solid var(--lav);padding:1.4rem 1.6rem;background:var(--white);border-radius:0 16px 16px 0;box-shadow:0 4px 20px rgba(124,92,191,.07);}
+.mini-t-card p{font-family:'Playfair Display',serif;font-size:.95rem;font-style:italic;color:var(--dark2);line-height:1.65;margin-bottom:1rem;}
+.mini-t-author{font-size:.78rem;color:var(--light);font-weight:500;}
+
+/* ══ ABOUT PAGE ══ */
+#about{background:var(--white);}
+.about-hero{padding:100px 6% 70px;background:linear-gradient(160deg,#f7f3fd,#ede6f8);display:flex;align-items:center;gap:5%;flex-wrap:wrap;}
+.about-hero-img{flex:0 0 42%;max-width:42%;border-radius:28px;overflow:hidden;box-shadow:0 24px 70px rgba(100,80,150,.18);position:relative;}
+.about-hero-img img{width:100%;display:block;}
+.about-hero-text{flex:1;min-width:280px;}
+.about-hero-text h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,3vw,2.8rem);font-weight:700;line-height:1.18;color:var(--dark2);margin-bottom:1.2rem;}
+.about-hero-text h1 em{font-style:italic;color:var(--accent);}
+.about-hero-text p{font-size:.95rem;color:var(--mid);line-height:1.8;font-weight:300;margin-bottom:.9rem;}
+
+/* Mission vision */
+.mission-vision{padding:80px 6%;background:linear-gradient(135deg,#1e1828 0%,#2d1e4a 100%);}
+.mv-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;}
+.mv-card{padding:2.5rem;border-radius:24px;border:1px solid rgba(255,255,255,.08);}
+.mv-card.mission{background:rgba(124,92,191,.18);}
+.mv-card.vision{background:rgba(201,169,110,.12);}
+.mv-card .mv-icon{font-size:2rem;margin-bottom:1.2rem;}
+.mv-card h3{font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:600;color:var(--white);margin-bottom:1rem;}
+.mv-card p{font-size:.9rem;color:rgba(255,255,255,.65);line-height:1.8;font-weight:300;}
+
+/* Story */
+.story{padding:90px 6%;background:var(--white);}
+.story-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;}
+.story-text .section-tag{justify-content:flex-start;}
+.story-text h2{margin-bottom:1.3rem;}
+.story-text p{font-size:.93rem;color:var(--mid);line-height:1.82;font-weight:300;margin-bottom:1rem;}
+.story-img img{width:100%;border-radius:28px;box-shadow:0 20px 60px rgba(100,80,150,.14);}
+
+/* Credentials */
+.credentials{padding:80px 6%;background:linear-gradient(160deg,#7c5cbf 0%,#9b6fd4 100%);}
+.cred-inner{max-width:1100px;margin:0 auto;}
+.cred-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem;margin-top:3rem;}
+.cred-card{background:rgba(255,255,255,.12);backdrop-filter:blur(8px);border-radius:20px;padding:1.8rem;text-align:center;border:1px solid rgba(255,255,255,.15);transition:transform .3s;}
+.cred-card:hover{transform:translateY(-5px);background:rgba(255,255,255,.2);}
+.cred-card .cred-icon{width:54px;height:54px;background:rgba(255,255,255,.15);border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;color:var(--gold2);font-size:1.3rem;}
+.cred-card h4{font-family:'Playfair Display',serif;font-size:1rem;font-weight:600;color:var(--white);margin-bottom:.4rem;}
+.cred-card p{font-size:.78rem;color:rgba(255,255,255,.7);line-height:1.55;}
+.credentials .section-heading{color:var(--white);}
+.credentials .section-sub{color:rgba(255,255,255,.7);}
+.credentials .section-tag{color:var(--gold2);}
+
+/* Approach */
+.approach{padding:90px 6%;background:var(--lav-soft);}
+.approach-inner{max-width:1100px;margin:0 auto;}
+.approach-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:3rem;}
+.approach-card{display:flex;gap:1.2rem;padding:1.8rem;background:var(--white);border-radius:20px;align-items:flex-start;box-shadow:0 4px 20px rgba(124,92,191,.07);border:1px solid rgba(155,142,196,.12);}
+.approach-num{flex:0 0 46px;height:46px;background:var(--accent);color:#fff;border-radius:14px;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;}
+.approach-card h4{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:600;color:var(--dark2);margin-bottom:.4rem;}
+.approach-card p{font-size:.83rem;color:var(--light);line-height:1.65;font-weight:300;}
+
+/* Values */
+.values{padding:80px 6%;background:linear-gradient(135deg,#c9a96e 0%,#a07835 100%);}
+.values-inner{max-width:1100px;margin:0 auto;text-align:center;}
+.values h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.5rem);font-weight:600;color:var(--white);margin-bottom:.6rem;}
+.values p{color:rgba(255,255,255,.75);margin-bottom:3rem;font-size:.93rem;}
+.values-row{display:flex;justify-content:center;gap:2.5rem;flex-wrap:wrap;}
+.val-item{color:var(--white);text-align:center;}
+.val-item i{font-size:1.8rem;color:rgba(255,255,255,.9);margin-bottom:.6rem;display:block;}
+.val-item span{display:block;font-size:.85rem;font-weight:500;letter-spacing:.04em;}
+
+/* ══ SERVICES PAGE ══ */
+#services{background:var(--white);}
+.serv-hero{padding:100px 6% 70px;background:linear-gradient(150deg,#f4f0fc,#ede6f8);text-align:center;}
+.serv-hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4vw,3.4rem);font-weight:700;color:var(--dark2);margin-top:.8rem;}
+.serv-hero h1 em{font-style:italic;color:var(--accent);}
+.serv-hero p{font-size:.97rem;color:var(--mid);max-width:580px;margin:1rem auto 0;line-height:1.78;font-weight:300;}
+
+/* Service cards full */
+.services-full{padding:80px 6%;background:var(--white);}
+.serv-full-inner{max-width:1100px;margin:0 auto;}
+.serv-full-card{display:grid;grid-template-columns:1fr 1fr;gap:4%;align-items:center;margin-bottom:5rem;padding-bottom:5rem;border-bottom:1px solid rgba(155,142,196,.15);}
+.serv-full-card:last-child{border:none;margin-bottom:0;padding-bottom:0;}
+.serv-full-card.reverse{direction:rtl;}
+.serv-full-card.reverse>*{direction:ltr;}
+.serv-img{border-radius:24px;overflow:hidden;box-shadow:0 16px 50px rgba(100,80,150,.13);}
+.serv-img img{width:100%;display:block;transition:transform .5s;}
+.serv-img:hover img{transform:scale(1.04);}
+.serv-body .serv-tag{display:inline-flex;align-items:center;gap:.5rem;background:var(--lav-soft);color:var(--accent);padding:.35rem .9rem;border-radius:50px;font-size:.74rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:1rem;}
+.serv-body h3{font-family:'Playfair Display',serif;font-size:clamp(1.5rem,2.5vw,2rem);font-weight:700;color:var(--dark2);margin-bottom:1rem;}
+.serv-body p{font-size:.9rem;color:var(--mid);line-height:1.8;font-weight:300;margin-bottom:1.2rem;}
+.serv-meta{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem;}
+.serv-meta-item{display:flex;align-items:center;gap:.4rem;font-size:.78rem;color:var(--light);background:var(--lav-soft);padding:.4rem .9rem;border-radius:50px;}
+.serv-meta-item i{color:var(--accent);}
+.who-for{margin-top:1rem;}
+.who-for h5{font-size:.78rem;font-weight:600;color:var(--dark2);letter-spacing:.05em;text-transform:uppercase;margin-bottom:.5rem;}
+.who-tags{display:flex;flex-wrap:wrap;gap:.4rem;}
+.who-tag{font-size:.74rem;background:var(--white);border:1px solid var(--lav);color:var(--accent);padding:.28rem .7rem;border-radius:50px;}
+
+/* First session */
+.first-session{padding:80px 6%;background:linear-gradient(135deg,#1e1828 0%,#3d2460 100%);}
+.first-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;}
+.first-img img{width:100%;border-radius:28px;box-shadow:0 20px 60px rgba(0,0,0,.3);}
+.first-text h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,2.8vw,2.4rem);font-weight:700;color:var(--white);margin-bottom:1.3rem;}
+.first-steps{list-style:none;display:flex;flex-direction:column;gap:1rem;}
+.first-steps li{display:flex;gap:1rem;align-items:flex-start;}
+.first-step-num{flex:0 0 34px;height:34px;background:var(--gold);color:var(--dark2);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:.82rem;font-weight:700;}
+.first-steps li .ftxt h5{font-size:.88rem;font-weight:600;color:var(--white);margin-bottom:.2rem;}
+.first-steps li .ftxt p{font-size:.8rem;color:rgba(255,255,255,.55);line-height:1.6;font-weight:300;}
+.first-session .section-tag{color:var(--gold);}
+
+/* Confidentiality full */
+.conf-full{padding:70px 6%;background:linear-gradient(135deg,#7c5cbf 0%,#5a3d9e 100%);}
+.conf-full-inner{max-width:900px;margin:0 auto;text-align:center;}
+.conf-full-inner h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.5rem);font-weight:600;color:var(--white);margin-bottom:1rem;}
+.conf-full-inner p{font-size:.93rem;color:rgba(255,255,255,.75);line-height:1.8;max-width:640px;margin:0 auto 2rem;}
+.conf-icons-row{display:flex;justify-content:center;gap:2rem;flex-wrap:wrap;}
+.conf-icon-item{display:flex;flex-direction:column;align-items:center;gap:.6rem;color:var(--white);}
+.conf-icon-item i{font-size:1.8rem;color:var(--gold2);}
+.conf-icon-item span{font-size:.78rem;opacity:.8;}
+
+/* ══ TESTIMONIALS PAGE ══ */
+#testimonials{background:var(--dark2);}
+.testis-hero{padding:100px 6% 60px;background:linear-gradient(150deg,#1e1828,#2d1e4a);text-align:center;}
+.testis-hero h1{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4vw,3.4rem);font-weight:700;color:var(--white);margin-top:.8rem;}
+.testis-hero h1 em{font-style:italic;color:var(--lav2);}
+.testis-hero p{font-size:.95rem;color:rgba(255,255,255,.5);max-width:540px;margin:1rem auto 0;line-height:1.78;font-weight:300;}
+
+/* Stats awareness */
+.mh-stats{padding:70px 6%;background:linear-gradient(135deg,#c9a96e 0%,#a07835 100%);}
+.mh-stats-inner{max-width:1100px;margin:0 auto;}
+.mh-stats h2{font-family:'Playfair Display',serif;font-size:clamp(1.5rem,2.5vw,2rem);font-weight:600;color:var(--white);text-align:center;margin-bottom:.5rem;}
+.mh-stats .sub{text-align:center;color:rgba(255,255,255,.7);font-size:.88rem;margin-bottom:3rem;}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;}
+.stat-box{background:rgba(255,255,255,.15);border-radius:20px;padding:1.8rem;text-align:center;border:1px solid rgba(255,255,255,.15);}
+.stat-box .big{font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:700;color:var(--white);line-height:1;}
+.stat-box .desc{font-size:.78rem;color:rgba(255,255,255,.75);margin-top:.5rem;line-height:1.5;}
+
+/* Reviews grid */
+.reviews-section{padding:80px 6%;background:linear-gradient(180deg,#2d2438 0%,#1e1828 100%);}
+.reviews-inner{max-width:1100px;margin:0 auto;}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem;}
+.review-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:2rem;transition:background .3s;}
+.review-card:hover{background:rgba(155,142,196,.12);}
+.stars{color:var(--gold);font-size:.85rem;margin-bottom:1rem;letter-spacing:.05em;}
+.review-card blockquote{font-family:'Playfair Display',serif;font-size:1rem;font-style:italic;color:rgba(255,255,255,.82);line-height:1.72;margin-bottom:1.5rem;}
+.rev-author{display:flex;align-items:center;gap:.8rem;}
+.rev-av{width:42px;height:42px;border-radius:50%;background:var(--lav);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:1rem;color:#fff;font-weight:700;flex:0 0 42px;}
+.rev-name{font-size:.86rem;color:var(--white);font-weight:500;}
+.rev-role{font-size:.72rem;color:rgba(255,255,255,.35);}
+
+/* Tips section */
+.tips-section{padding:80px 6%;background:linear-gradient(135deg,#7c5cbf 0%,#9b6fd4 100%);}
+.tips-inner{max-width:1100px;margin:0 auto;}
+.tips-section h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,2.8vw,2.3rem);font-weight:600;color:var(--white);margin-bottom:.5rem;}
+.tips-section .sub{color:rgba(255,255,255,.65);margin-bottom:3rem;font-size:.9rem;}
+.tips-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.tip-card{border-radius:20px;padding:1.8rem;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.08);}
+.tip-card .tip-num{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:rgba(255,255,255,.25);line-height:1;margin-bottom:.8rem;}
+.tip-card h4{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:600;color:var(--white);margin-bottom:.5rem;}
+.tip-card p{font-size:.82rem;color:rgba(255,255,255,.65);line-height:1.7;font-weight:300;}
+.tips-section .section-tag{color:var(--gold2);}
+
+/* FAQ */
+.faq-section{padding:80px 6%;background:linear-gradient(180deg,#1e1828 0%,#2d2438 100%);}
+.faq-inner{max-width:820px;margin:0 auto;}
+.faq-section h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,2.8vw,2.3rem);font-weight:600;color:var(--white);text-align:center;margin-bottom:.5rem;}
+.faq-section .sub{color:rgba(255,255,255,.45);text-align:center;margin-bottom:3rem;font-size:.9rem;}
+.faq-item{border:1px solid rgba(255,255,255,.08);border-radius:14px;margin-bottom:1rem;overflow:hidden;transition:border-color .3s;}
+.faq-item.open{border-color:rgba(155,142,196,.4);}
+.faq-q{width:100%;background:none;border:none;text-align:left;padding:1.3rem 1.5rem;display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-family:'Jost',sans-serif;font-size:.92rem;font-weight:500;color:var(--white);gap:1rem;}
+.faq-q i{color:var(--lav);transition:transform .3s;flex:0 0 auto;}
+.faq-item.open .faq-q i{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s;}
+.faq-item.open .faq-a{max-height:300px;padding:0 1.5rem 1.3rem;}
+.faq-a p{font-size:.86rem;color:rgba(255,255,255,.5);line-height:1.75;font-weight:300;}
+
+/* CTA banner */
+.cta-banner{padding:80px 6%;background:linear-gradient(135deg,#9b8ec4,#7c5cbf,#5a3d9e);text-align:center;}
+.cta-banner h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,3.5vw,3rem);font-weight:700;color:var(--white);margin-bottom:.8rem;}
+.cta-banner p{color:rgba(255,255,255,.8);font-size:.97rem;max-width:520px;margin:0 auto 2.5rem;line-height:1.75;font-weight:300;}
+.cta-banner .btn-primary{background:var(--white);color:var(--accent);}
+.cta-banner .btn-primary:hover{background:var(--gold2);color:var(--dark2);}
+
+/* ══ BOOKING PAGE ══ */
+#booking{background:linear-gradient(150deg,#f7f3fd,#ede6f8);}
+.booking-page{padding:100px 6% 80px;display:flex;gap:5%;flex-wrap:wrap;align-items:flex-start;max-width:1200px;margin:0 auto;}
+.booking-left{flex:0 0 40%;max-width:40%;}
+.booking-left h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,3.5vw,3rem);font-weight:700;line-height:1.2;color:var(--dark2);margin-bottom:1.2rem;}
+.booking-left h1 em{font-style:italic;color:var(--accent);}
+.booking-left p{font-size:.93rem;color:var(--mid);line-height:1.8;font-weight:300;margin-bottom:2rem;}
+.booking-features{display:flex;flex-direction:column;gap:1rem;}
+.bf-item{display:flex;align-items:center;gap:.9rem;}
+.bf-icon{width:38px;height:38px;background:var(--accent);border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:.9rem;flex:0 0 38px;}
+.bf-item span{font-size:.85rem;color:var(--mid);font-weight:400;}
+.booking-right{flex:1;min-width:300px;}
+.booking-form-wrap{background:var(--white);border-radius:28px;padding:2.8rem;box-shadow:0 24px 70px rgba(100,80,150,.13);}
+.booking-form-wrap h2{font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:700;color:var(--dark2);margin-bottom:.4rem;}
+.booking-form-wrap .sub{font-size:.82rem;color:var(--light);margin-bottom:2rem;}
+.form-group{margin-bottom:1.2rem;}
+.form-group label{display:block;font-size:.76rem;font-weight:600;color:var(--mid);margin-bottom:.4rem;letter-spacing:.04em;text-transform:uppercase;}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:.82rem 1.1rem;border:1.5px solid rgba(155,142,196,.25);border-radius:12px;font-family:'Jost',sans-serif;font-size:.88rem;color:var(--dark2);background:var(--lav-soft);transition:all .2s;outline:none;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--lav);box-shadow:0 0 0 3px rgba(155,142,196,.15);background:var(--white);}
+.form-group textarea{resize:vertical;min-height:90px;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;}
+.wa-btn{width:100%;padding:1rem;background:#25d366;color:#fff;border:none;border-radius:14px;font-family:'Jost',sans-serif;font-size:.95rem;font-weight:600;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:.6rem;transition:all .25s;margin-top:.5rem;letter-spacing:.02em;}
+.wa-btn:hover{background:#1da851;transform:translateY(-2px);box-shadow:0 10px 30px rgba(37,211,102,.3);}
+.form-note{text-align:center;font-size:.74rem;color:var(--light);margin-top:.8rem;}
+
+/* ══ FOOTER ══ */
+footer{background:#120f1c;padding:4rem 6% 2rem;}
+.footer-inner{max-width:1100px;margin:0 auto;}
+.footer-top{display:grid;grid-template-columns:1.8fr 1fr 1fr;gap:4%;padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,.07);}
+.footer-brand .logo{display:block;margin-bottom:1rem;}
+.footer-brand p{font-size:.83rem;color:rgba(255,255,255,.4);line-height:1.75;max-width:280px;font-weight:300;}
+.footer-col h5{font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem;}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:.6rem;}
+.footer-col ul a{text-decoration:none;font-size:.83rem;color:rgba(255,255,255,.4);transition:color .2s;}
+.footer-col ul a:hover{color:var(--lav2);}
+.social-icons{display:flex;gap:.7rem;margin-top:1.5rem;flex-wrap:wrap;}
+.soc-icon{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.45);font-size:.88rem;text-decoration:none;transition:all .25s;}
+.soc-icon:hover{transform:translateY(-3px);}
+.soc-icon.ig:hover{background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);border-color:transparent;color:#fff;}
+.soc-icon.fb:hover{background:#1877f2;border-color:#1877f2;color:#fff;}
+.soc-icon.tw:hover{background:#1da1f2;border-color:#1da1f2;color:#fff;}
+.soc-icon.tt:hover{background:#010101;border-color:#555;color:#fff;}
+.soc-icon.yt:hover{background:#ff0000;border-color:#ff0000;color:#fff;}
+.soc-icon.wa:hover{background:#25d366;border-color:#25d366;color:#fff;}
+.footer-bottom{max-width:1100px;margin:.t auto;padding-top:1.8rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:gap;}
+.footer-bottom p{font-size:.76rem;color:rgba(255,255,255,.22);}
+
+/* ══ ANIMATIONS ══ */
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
+@keyframes fadeRight{from{opacity:0;transform:translateX(40px);}to{opacity:1;transform:translateX(0);}}
+@keyframes slideDown{from{opacity:0;transform:translateY(-10px);}to{opacity:1;transform:translateY(0);}}
+
+/* ══ RESPONSIVE ══ */
+@media(max-width:860px){
+  .nav-links,.nav-cta{display:none;}
+  .hamburger{display:flex;}
+  .mini-t-grid{grid-template-columns:1fr;}
+}
+@media(max-width:1024px){
+  .hero-inner{flex-direction:column;}
+  .hero-img-wrap{flex:0 0 100%;max-width:100%;max-height:380px;overflow:hidden;border-radius:24px;}
+  .hero-img-wrap img{border-radius:24px;}
+  .hero-float-card{bottom:-10px;left:10px;}
+  .who-cards{grid-template-columns:1fr;}
+  .how-steps{grid-template-columns:1fr 1fr;}
+  .how-steps::before{display:none;}
+  .serv-prev-grid{grid-template-columns:1fr 1fr;}
+  .mv-inner{grid-template-columns:1fr;}
+  .story-inner{grid-template-columns:1fr;}
+  .cred-grid{grid-template-columns:1fr 1fr;}
+  .approach-grid{grid-template-columns:1fr;}
+  .first-inner{grid-template-columns:1fr;}
+  .first-img{order:-1;}
+  .stats-row{grid-template-columns:1fr 1fr;}
+  .reviews-grid{grid-template-columns:1fr 1fr;}
+  .tips-grid{grid-template-columns:1fr 1fr;}
+  .serv-full-card{grid-template-columns:1fr;}
+  .serv-full-card.reverse{direction:ltr;}
+  .booking-left{flex:0 0 100%;max-width:100%;}
+  .footer-top{grid-template-columns:1fr 1fr;}
+  .about-hero{flex-direction:column;}
+  .about-hero-img{flex:0 0 100%;max-width:100%;}
+}
+@media(max-width:640px){
+  .who-cards{grid-template-columns:1fr;}
+  .serv-prev-grid{grid-template-columns:1fr;}
+  .how-steps{grid-template-columns:1fr;}
+  .cred-grid{grid-template-columns:1fr 1fr;}
+  .stats-row{grid-template-columns:1fr 1fr;}
+  .reviews-grid{grid-template-columns:1fr;}
+  .tips-grid{grid-template-columns:1fr;}
+  .footer-top{grid-template-columns:1fr;}
+  .form-row{grid-template-columns:1fr;}
+  .mv-inner{grid-template-columns:1fr;}
+  .booking-form-wrap{padding:2rem 1.4rem;}
+  .hero-float-card{display:none;}
+  .hero-stats{gap:1.2rem;}
+  .stat-divider{display:none;}
+  .booking-page{padding:90px 5% 60px;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="logo" href="#" onclick="showSection('home');return false;">Nova<span>Care</span></a>
+  <ul class="nav-links">
+    <li><a href="#" onclick="showSection('home');return false;">Home</a></li>
+    <li><a href="#" onclick="showSection('about');return false;">About</a></li>
+    <li><a href="#" onclick="showSection('services');return false;">Services</a></li>
+    <li><a href="#" onclick="showSection('testimonials');return false;">Testimonials</a></li>
+  </ul>
+  <a class="nav-cta" href="#" onclick="showSection('booking');return false;">Book a Session</a>
+  <button class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#" onclick="showSection('home');toggleMenu();return false;">Home</a>
+  <a href="#" onclick="showSection('about');toggleMenu();return false;">About</a>
+  <a href="#" onclick="showSection('services');toggleMenu();return false;">Services</a>
+  <a href="#" onclick="showSection('testimonials');toggleMenu();return false;">Testimonials</a>
+  <a href="#" onclick="showSection('booking');toggleMenu();return false;">Book a Session</a>
+</div>
+
+<!-- ════════════════ HOME ════════════════ -->
+<section id="home" class="active">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-badge"><i class="fas fa-circle"></i> Accepting New Clients — Online & In-Person</div>
+        <h1>You Deserve to <em>Heal,<br>Grow</em> & Thrive</h1>
+        <p>Nova Care is a safe, compassionate space for anyone ready to take the courageous step toward healing. Whether you're navigating grief, anxiety, relationship struggles, or simply searching for more — we're here to walk this journey with you.</p>
+        <div class="hero-btns">
+          <button class="btn-primary" onclick="showSection('booking')"><i class="fas fa-calendar-check"></i> Book a Session</button>
+          <button class="btn-outline" onclick="showSection('services')">Explore Services</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item"><div class="num">10+</div><div class="lbl">Years of Experience</div></div>
+          <div class="stat-divider"></div>
+          <div class="stat-item"><div class="num">500+</div><div class="lbl">Clients Helped</div></div>
+          <div class="stat-divider"></div>
+          <div class="stat-item"><div class="num">98%</div><div class="lbl">Satisfaction Rate</div></div>
+        </div>
+      </div>
+      <div class="hero-img-wrap">
+        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=700&q=80" alt="Nova Care Therapist"/>
+        <div class="hero-float-card">
+          <div class="icon"><i class="fas fa-shield-heart"></i></div>
+          <div class="txt"><div class="t1">100% Confidential</div><div class="t2">Your privacy is sacred</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Who We Help -->
+  <div class="who-help">
+    <div class="who-help-inner">
+      <div class="header">
+        <div class="section-tag" style="justify-content:center;">Who We Help</div>
+        <h2 class="section-heading" style="text-align:center;">Healing for Every <em>Season of Life</em></h2>
+        <p class="section-sub" style="margin:1rem auto 0;text-align:center;">Whether you're facing personal challenges, relationship difficulties, or family dynamics — Nova Care is here for you.</p>
+      </div>
+      <div class="who-cards">
+        <div class="who-card">
+          <img src="https://images.unsplash.com/photo-1509909756405-be0199881695?w=600&q=80" alt="Individuals"/>
+          <div class="who-card-overlay"></div>
+          <div class="who-card-icon"><i class="fas fa-user"></i></div>
+          <div class="who-card-body">
+            <h3>Individuals</h3>
+            <p>Personal therapy for anxiety, depression, trauma, life transitions, grief, and self-growth. You don't have to carry it alone.</p>
+          </div>
+        </div>
+        <div class="who-card">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600&q=80" alt="Couples"/>
+          <div class="who-card-overlay"></div>
+          <div class="who-card-icon"><i class="fas fa-heart"></i></div>
+          <div class="who-card-body">
+            <h3>Couples</h3>
+            <p>Rebuilding trust, improving communication, and rediscovering intimacy. Marriage and relationship counselling that actually works.</p>
+          </div>
+        </div>
+        <div class="who-card">
+          <img src="https://images.unsplash.com/photo-1536640712-4d4c36ff0e4e?w=600&q=80" alt="Families"/>
+          <div class="who-card-overlay"></div>
+          <div class="who-card-icon"><i class="fas fa-house-chimney-heart"></i></div>
+          <div class="who-card-body">
+            <h3>Families</h3>
+            <p>Restoring harmony, resolving conflict, and building healthier dynamics so every family member can truly thrive together.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- How It Works -->
+  <div class="how-it-works">
+    <div class="how-inner">
+      <div style="text-align:center;">
+        <div class="section-tag" style="justify-content:center;">The Process</div>
+        <h2 class="section-heading" style="text-align:center;">Getting Started is <em>Simpler Than You Think</em></h2>
+        <p class="section-sub" style="margin:1rem auto 0;text-align:center;">Four easy steps from the moment you reach out to your first breakthrough session.</p>
+      </div>
+      <div class="how-steps">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h4>Fill the Booking Form</h4>
+          <p>Share your name, preferred service, and session type. It takes less than 2 minutes — no long calls needed.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h4>We Confirm via WhatsApp</h4>
+          <p>Your booking details arrive straight to our WhatsApp. We confirm your session time promptly and personally.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h4>Attend Your Session</h4>
+          <p>Join us in-person or online — whichever feels right for you. Your first session is a calm, judgment-free conversation.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">04</div>
+          <h4>Begin Your Journey</h4>
+          <p>Together we create a personalised healing plan. Real progress. Real growth. At your own pace, always.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Featured Services -->
+  <div class="services-preview">
+    <div class="serv-prev-inner">
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1.5rem;margin-bottom:3rem;">
+        <div>
+          <div class="section-tag">What We Offer</div>
+          <h2 class="section-heading">Specialised Care for <em>Every Need</em></h2>
+        </div>
+        <button class="btn-outline" onclick="showSection('services')">View All Services</button>
+      </div>
+      <div class="serv-prev-grid">
+        <div class="serv-prev-card" onclick="showSection('services')">
+          <div class="serv-icon"><i class="fas fa-heart"></i></div>
+          <h4>Marriage Counselling</h4>
+          <p>Rebuild connection and communication. Rediscover the love that brought you together.</p>
+        </div>
+        <div class="serv-prev-card" onclick="showSection('services')">
+          <div class="serv-icon"><i class="fas fa-brain"></i></div>
+          <h4>Mental Health Therapy</h4>
+          <p>Professional emotional support for life's deepest challenges and personal growth.</p>
+        </div>
+        <div class="serv-prev-card" onclick="showSection('services')">
+          <div class="serv-icon"><i class="fas fa-hand-holding-heart"></i></div>
+          <h4>Grief Counselling</h4>
+          <p>Process loss gently and find meaning again. You are not alone in your grief.</p>
+        </div>
+        <div class="serv-prev-card" onclick="showSection('services')">
+          <div class="serv-icon"><i class="fas fa-users"></i></div>
+          <h4>Family Therapy</h4>
+          <p>Restore harmony and build healthier family dynamics through guided healing.</p>
+        </div>
+        <div class="serv-prev-card" onclick="showSection('services')">
+          <div class="serv-icon"><i class="fas fa-cloud-sun"></i></div>
+          <h4>Anxiety & Depression</h4>
+          <p>Reclaim your peace. Evidence-based therapy to help you manage and overcome.</p>
+        </div>
+        <div class="serv-prev-card" onclick="showSection('services')">
+          <div class="serv-icon"><i class="fas fa-shield-heart"></i></div>
+          <h4>Trauma Therapy</h4>
+          <p>Heal from the past. Rebuild confidence and freedom in your present life.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quote -->
+  <div class="quote-section">
+    <div class="quote-inner">
+      <div class="quote-mark">"</div>
+      <blockquote>Healing is not linear — but with the right support, every step forward is a victory worth celebrating.</blockquote>
+      <cite>— Nova Care Philosophy</cite>
+    </div>
+  </div>
+
+  <!-- Confidentiality Banner -->
+  <div class="confidentiality">
+    <div class="conf-inner">
+      <div class="conf-icon-wrap"><i class="fas fa-lock"></i></div>
+      <div class="conf-text">
+        <h3>Your Privacy is Sacred to Us</h3>
+        <p>Everything shared within a Nova Care session is completely confidential. We operate under strict professional ethics — your story, your pain, and your progress belong only to you. You can speak freely, knowing you are always safe here.</p>
+        <div class="conf-pills">
+          <span class="conf-pill"><i class="fas fa-check"></i> 100% Confidential</span>
+          <span class="conf-pill"><i class="fas fa-check"></i> No Judgment</span>
+          <span class="conf-pill"><i class="fas fa-check"></i> Ethically Trained</span>
+          <span class="conf-pill"><i class="fas fa-check"></i> Safe Space</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mini Testimonials -->
+  <div class="mini-testis">
+    <div class="mini-t-inner">
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1.5rem;margin-bottom:3rem;">
+        <div>
+          <div class="section-tag">Real Stories</div>
+          <h2 class="section-heading">Words From Those <em>We've Walked With</em></h2>
+        </div>
+        <button class="btn-outline" onclick="showSection('testimonials')">Read All Stories</button>
+      </div>
+      <div class="mini-t-grid">
+        <div class="mini-t-card">
+          <p>"Nova Care gave me back myself. I walked in broken and discovered a strength I never knew I had."</p>
+          <div class="mini-t-author">— Adaeze O., Lagos</div>
+        </div>
+        <div class="mini-t-card">
+          <p>"My husband and I were on the edge of divorce. After just a few sessions, we found each other again."</p>
+          <div class="mini-t-author">— Chioma & Emeka B., Abuja</div>
+        </div>
+        <div class="mini-t-card">
+          <p>"I finally feel like myself again. Nova Care's approach felt so human, so warm. I'm deeply grateful."</p>
+          <div class="mini-t-author">— Tunde F., Online</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ════════════════ ABOUT ════════════════ -->
+<section id="about">
+
+  <div class="about-hero">
+    <div class="about-hero-img">
+      <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=800&q=80" alt="Nova Care counsellor"/>
+    </div>
+    <div class="about-hero-text">
+      <div class="section-tag">About Nova Care</div>
+      <h1>A Practice Built on <em>Love, Science<br>& Deep Compassion</em></h1>
+      <p>Nova Care was founded on a simple but powerful belief: that every human being, regardless of their background or struggle, deserves professional, compassionate, and accessible mental health support.</p>
+      <p>We are more than a therapy practice. We are a haven — a space where your story is honoured, your pain is witnessed, and your growth is celebrated every step of the way.</p>
+      <div style="display:flex;gap:1rem;margin-top:1.8rem;flex-wrap:wrap;">
+        <button class="btn-primary" onclick="showSection('booking')">Begin Your Journey</button>
+        <button class="btn-outline" onclick="showSection('services')">Our Services</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mission & Vision -->
+  <div class="mission-vision">
+    <div class="mv-inner">
+      <div class="mv-card mission">
+        <div class="mv-icon">🌱</div>
+        <h3>Our Mission</h3>
+        <p>To provide accessible, professional, and deeply human mental health care that empowers individuals, couples, and families to heal, grow, and live with purpose. We are committed to breaking the stigma around mental health in our communities — one session, one story, one life at a time.</p>
+      </div>
+      <div class="mv-card vision">
+        <div class="mv-icon">✨</div>
+        <h3>Our Vision</h3>
+        <p>A society where mental wellness is prioritised, celebrated, and within reach for everyone. Where seeking help is seen as courage, not weakness. Where every person has the tools to thrive emotionally, relationally, and spiritually — and where Nova Care is a trusted name in that transformation.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Story -->
+  <div class="story">
+    <div class="story-inner">
+      <div class="story-text">
+        <div class="section-tag">Our Story</div>
+        <h2 class="section-heading">Born From a <em>Calling to Heal</em></h2>
+        <p>Nova Care began with a simple but urgent observation: too many people in our communities were suffering in silence — carrying grief, trauma, anxiety, and broken relationships with no safe place to turn.</p>
+        <p>What started as a single counselling room has grown into a full-service practice offering both in-person and online therapy sessions to clients across Nigeria and the diaspora. We've walked through grief, rebuilt marriages, steadied minds, and held space for some of the hardest moments in people's lives.</p>
+        <p>We built Nova Care because we believe healing is not a luxury — it is a right. And we show up every single day to honour that belief.</p>
+      </div>
+      <div class="story-img">
+        <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?w=700&q=80" alt="Our story"/>
+      </div>
+    </div>
+  </div>
+
+  <!-- Credentials -->
+  <div class="credentials">
+    <div class="cred-inner">
+      <div style="text-align:center;margin-bottom:3rem;">
+        <div class="section-tag" style="justify-content:center;">Qualifications</div>
+        <h2 class="section-heading" style="text-align:center;">Trained, Certified & <em>Committed</em></h2>
+        <p class="section-sub" style="margin:1rem auto 0;text-align:center;">Our credentials are your assurance that you are in safe, professional hands.</p>
+      </div>
+      <div class="cred-grid">
+        <div class="cred-card">
+          <div class="cred-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h4>Licensed Therapist</h4>
+          <p>Fully licensed and registered mental health professional with recognised qualifications.</p>
+        </div>
+        <div class="cred-card">
+          <div class="cred-icon"><i class="fas fa-certificate"></i></div>
+          <h4>CBT Certified</h4>
+          <p>Certified in Cognitive Behavioural Therapy — one of the most effective evidence-based approaches.</p>
+        </div>
+        <div class="cred-card">
+          <div class="cred-icon"><i class="fas fa-people-arrows"></i></div>
+          <h4>Couples Specialist</h4>
+          <p>Advanced training in marriage and relationship counselling including the Gottman Method.</p>
+        </div>
+        <div class="cred-card">
+          <div class="cred-icon"><i class="fas fa-brain"></i></div>
+          <h4>Trauma-Informed</h4>
+          <p>Trained in trauma-focused therapy approaches, including EMDR and somatic techniques.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Approach -->
+  <div class="approach">
+    <div class="approach-inner">
+      <div style="text-align:center;margin-bottom:3rem;">
+        <div class="section-tag" style="justify-content:center;">How We Work</div>
+        <h2 class="section-heading" style="text-align:center;">Our Therapeutic <em>Approach</em></h2>
+        <p class="section-sub" style="margin:1rem auto 0;text-align:center;">No two people are alike. Our approach is always tailored, always human, always centred on you.</p>
+      </div>
+      <div class="approach-grid">
+        <div class="approach-card">
+          <div class="approach-num">1</div>
+          <div><h4>Listen First, Always</h4><p>Every journey begins with genuinely hearing you — your story, your pain, your goals. We never assume. We always ask.</p></div>
+        </div>
+        <div class="approach-card">
+          <div class="approach-num">2</div>
+          <div><h4>Evidence-Based Methods</h4><p>We integrate CBT, psychodynamic therapy, EMDR, and solution-focused techniques — choosing what works best for your specific situation.</p></div>
+        </div>
+        <div class="approach-card">
+          <div class="approach-num">3</div>
+          <div><h4>Culturally Grounded</h4><p>We understand the unique cultural contexts of Nigerian and African communities. Our therapy is sensitive, relevant, and never one-size-fits-all.</p></div>
+        </div>
+        <div class="approach-card">
+          <div class="approach-num">4</div>
+          <div><h4>Progress You Can Feel</h4><p>We track your growth, celebrate your wins, and adjust our approach as you evolve. Healing is dynamic — and so are we.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Values -->
+  <div class="values">
+    <div class="values-inner">
+      <h2>What We Stand For</h2>
+      <p>Our core values guide every session, every relationship, every decision we make at Nova Care.</p>
+      <div class="values-row">
+        <div class="val-item"><i class="fas fa-heart"></i><span>Compassion</span></div>
+        <div class="val-item"><i class="fas fa-lock"></i><span>Confidentiality</span></div>
+        <div class="val-item"><i class="fas fa-balance-scale"></i><span>Integrity</span></div>
+        <div class="val-item"><i class="fas fa-handshake"></i><span>Respect</span></div>
+        <div class="val-item"><i class="fas fa-star"></i><span>Excellence</span></div>
+        <div class="val-item"><i class="fas fa-globe-africa"></i><span>Inclusion</span></div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ════════════════ SERVICES ════════════════ -->
+<section id="services">
+
+  <div class="serv-hero">
+    <div class="section-tag" style="justify-content:center;">Our Services</div>
+    <h1>Specialised Therapy for <em>Every Journey</em></h1>
+    <p>Every person who walks through our door — or logs into a session — carries a unique story. Our services are designed to meet you exactly where you are.</p>
+  </div>
+
+  <div class="services-full">
+    <div class="serv-full-inner">
+
+      <div class="serv-full-card">
+        <div class="serv-img">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=700&q=80" alt="Marriage Counselling"/>
+        </div>
+        <div class="serv-body">
+          <div class="serv-tag"><i class="fas fa-heart"></i> Marriage Counselling</div>
+          <h3>Rebuild What Matters Most</h3>
+          <p>Every relationship goes through seasons — and some seasons feel impossibly hard. Our marriage counselling creates a safe, guided space for couples to communicate honestly, rebuild trust, and rediscover the love that brought them together.</p>
+          <p>Whether you're facing recurring conflict, emotional distance, infidelity, or simply drifting apart — we provide the tools and support to transform your relationship.</p>
+          <div class="serv-meta">
+            <div class="serv-meta-item"><i class="fas fa-clock"></i> 60–90 min sessions</div>
+            <div class="serv-meta-item"><i class="fas fa-video"></i> Online & In-Person</div>
+            <div class="serv-meta-item"><i class="fas fa-calendar"></i> Weekly or bi-weekly</div>
+          </div>
+          <div class="who-for">
+            <h5>Who this is for</h5>
+            <div class="who-tags">
+              <span class="who-tag">Engaged couples</span>
+              <span class="who-tag">Married couples</span>
+              <span class="who-tag">Couples in crisis</span>
+              <span class="who-tag">Pre-divorce consideration</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="serv-full-card reverse">
+        <div class="serv-img">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=700&q=80" alt="Mental Health Therapy"/>
+        </div>
+        <div class="serv-body">
+          <div class="serv-tag"><i class="fas fa-brain"></i> Mental Health Therapy</div>
+          <h3>Reclaim Your Inner Peace</h3>
+          <p>Life can feel overwhelming — and sometimes the weight of it all becomes too heavy to carry alone. Our individual mental health therapy sessions offer a confidential, compassionate space to process your emotions, understand your patterns, and build genuine resilience.</p>
+          <p>Using proven methods like CBT, psychodynamic therapy, and mindfulness-based approaches, we work with you to create lasting change from the inside out.</p>
+          <div class="serv-meta">
+            <div class="serv-meta-item"><i class="fas fa-clock"></i> 50–60 min sessions</div>
+            <div class="serv-meta-item"><i class="fas fa-video"></i> Online & In-Person</div>
+            <div class="serv-meta-item"><i class="fas fa-calendar"></i> Weekly sessions</div>
+          </div>
+          <div class="who-for">
+            <h5>Who this is for</h5>
+            <div class="who-tags">
+              <span class="who-tag">Adults 18+</span>
+              <span class="who-tag">Young professionals</span>
+              <span class="who-tag">Diaspora clients</span>
+              <span class="who-tag">Anyone seeking growth</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="serv-full-card">
+        <div class="serv-img">
+          <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=700&q=80" alt="Grief Counselling"/>
+        </div>
+        <div class="serv-body">
+          <div class="serv-tag"><i class="fas fa-hand-holding-heart"></i> Grief Counselling</div>
+          <h3>You Don't Have to Grieve Alone</h3>
+          <p>Grief is one of the most profound human experiences — and one of the loneliest. Whether you've lost a loved one, a relationship, a pregnancy, a job, or a version of yourself, grief deserves space, time, and gentle guidance.</p>
+          <p>We help you honour your loss, move through the stages of grief at your own pace, and discover how to carry love forward while still living fully.</p>
+          <div class="serv-meta">
+            <div class="serv-meta-item"><i class="fas fa-clock"></i> 60 min sessions</div>
+            <div class="serv-meta-item"><i class="fas fa-video"></i> Online & In-Person</div>
+            <div class="serv-meta-item"><i class="fas fa-calendar"></i> Flexible scheduling</div>
+          </div>
+          <div class="who-for">
+            <h5>Who this is for</h5>
+            <div class="who-tags">
+              <span class="who-tag">Bereaved individuals</span>
+              <span class="who-tag">Divorce recovery</span>
+              <span class="who-tag">Job loss</span>
+              <span class="who-tag">Life transitions</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="serv-full-card reverse">
+        <div class="serv-img">
+          <img src="https://images.unsplash.com/photo-1536640712-4d4c36ff0e4e?w=700&q=80" alt="Family Therapy"/>
+        </div>
+        <div class="serv-body">
+          <div class="serv-tag"><i class="fas fa-users"></i> Family Therapy</div>
+          <h3>Restore Harmony at Home</h3>
+          <p>Families are complex — and conflict, misunderstanding, or pain within the family unit can affect every member deeply. Family therapy at Nova Care brings the whole family into a shared healing space, guided by a professional who understands cultural dynamics and relational patterns.</p>
+          <p>We help families communicate better, resolve long-standing conflicts, support a struggling member, and rebuild a foundation of love and safety.</p>
+          <div class="serv-meta">
+            <div class="serv-meta-item"><i class="fas fa-clock"></i> 75–90 min sessions</div>
+            <div class="serv-meta-item"><i class="fas fa-video"></i> Online & In-Person</div>
+            <div class="serv-meta-item"><i class="fas fa-calendar"></i> Bi-weekly sessions</div>
+          </div>
+          <div class="who-for">
+            <h5>Who this is for</h5>
+            <div class="who-tags">
+              <span class="who-tag">Blended families</span>
+              <span class="who-tag">Parent-child conflict</span>
+              <span class="who-tag">Families in crisis</span>
+              <span class="who-tag">Supporting a loved one</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="serv-full-card">
+        <div class="serv-img">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=700&q=80" alt="Anxiety and Depression"/>
+        </div>
+        <div class="serv-body">
+          <div class="serv-tag"><i class="fas fa-cloud-sun"></i> Anxiety & Depression</div>
+          <h3>Find Your Way Back to the Light</h3>
+          <p>Anxiety and depression are among the most common yet most misunderstood mental health challenges. They can make the simplest tasks feel impossible and rob you of joy, energy, and connection.</p>
+          <p>At Nova Care, we use structured, evidence-based therapy — including CBT, behavioural activation, and mindfulness — to help you understand the roots of your struggle and develop real, lasting coping strategies.</p>
+          <div class="serv-meta">
+            <div class="serv-meta-item"><i class="fas fa-clock"></i> 50–60 min sessions</div>
+            <div class="serv-meta-item"><i class="fas fa-video"></i> Online & In-Person</div>
+            <div class="serv-meta-item"><i class="fas fa-calendar"></i> Weekly sessions</div>
+          </div>
+          <div class="who-for">
+            <h5>Who this is for</h5>
+            <div class="who-tags">
+              <span class="who-tag">Chronic anxiety</span>
+              <span class="who-tag">Depression episodes</span>
+              <span class="who-tag">Burnout</span>
+              <span class="who-tag">Panic disorders</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="serv-full-card reverse">
+        <div class="serv-img">
+          <img src="https://images.unsplash.com/photo-1493612276216-ee3925520721?w=700&q=80" alt="Trauma Therapy"/>
+        </div>
+        <div class="serv-body">
+          <div class="serv-tag"><i class="fas fa-shield-heart"></i> Trauma Therapy</div>
+          <h3>Your Past Does Not Define You</h3>
+          <p>Trauma leaves invisible wounds — affecting how we think, feel, relate, and live. Whether rooted in childhood, relationships, violence, loss, or life-altering events, trauma deserves specialised, compassionate care.</p>
+          <p>Nova Care's trauma-informed approach uses EMDR, somatic therapy, and narrative techniques to help you process what happened, release what no longer serves you, and build a life of confidence, safety, and freedom.</p>
+          <div class="serv-meta">
+            <div class="serv-meta-item"><i class="fas fa-clock"></i> 60–90 min sessions</div>
+            <div class="serv-meta-item"><i class="fas fa-video"></i> Online & In-Person</div>
+            <div class="serv-meta-item"><i class="fas fa-calendar"></i> Weekly sessions</div>
+          </div>
+          <div class="who-for">
+            <h5>Who this is for</h5>
+            <div class="who-tags">
+              <span class="who-tag">Childhood trauma</span>
+              <span class="who-tag">Abuse survivors</span>
+              <span class="who-tag">PTSD</span>
+              <span class="who-tag">Relationship trauma</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- First Session -->
+  <div class="first-session">
+    <div class="first-inner">
+      <div class="first-img">
+        <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=700&q=80" alt="First therapy session"/>
+      </div>
+      <div class="first-text">
+        <div class="section-tag">Your First Visit</div>
+        <h2 class="section-heading">What to Expect in Your <em>First Session</em></h2>
+        <ul class="first-steps">
+          <li><div class="first-step-num">1</div><div class="ftxt"><h5>A Warm Welcome</h5><p>Your therapist will greet you warmly — online or in person. There is no pressure and no rush. This is your space.</p></div></li>
+          <li><div class="first-step-num">2</div><div class="ftxt"><h5>Your Story, Your Pace</h5><p>You'll be gently invited to share what brings you in. You only share what you're ready to share — nothing more.</p></div></li>
+          <li><div class="first-step-num">3</div><div class="ftxt"><h5>Understanding Your Goals</h5><p>Together we explore what healing looks like for you — what you want to feel, do, and achieve through therapy.</p></div></li>
+          <li><div class="first-step-num">4</div><div class="ftxt"><h5>Your Personalised Plan</h5><p>We outline an approach tailored specifically to you — timelines, methods, and session frequency designed around your life.</p></div></li>
+          <li><div class="first-step-num">5</div><div class="ftxt"><h5>Leave Feeling Heard</h5><p>Most clients leave their first session saying they feel lighter — already seen, already heard. That's where healing begins.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confidentiality Full -->
+  <div class="conf-full">
+    <div class="conf-full-inner">
+      <div class="section-tag" style="justify-content:center;color:var(--gold);">Your Privacy</div>
+      <h2>Everything Shared Here <em style="font-style:italic;color:var(--lav2);">Stays Here</em></h2>
+      <p>Nova Care operates under the strictest standards of professional confidentiality. Your sessions, your story, and your progress are entirely private — shared with no one without your explicit consent. We are bound by professional ethics, and we take that responsibility seriously.</p>
+      <div class="conf-icons-row">
+        <div class="conf-icon-item"><i class="fas fa-lock"></i><span>100% Confidential</span></div>
+        <div class="conf-icon-item"><i class="fas fa-user-shield"></i><span>Privacy Protected</span></div>
+        <div class="conf-icon-item"><i class="fas fa-file-shield"></i><span>Secure Records</span></div>
+        <div class="conf-icon-item"><i class="fas fa-handshake-angle"></i><span>Ethical Practice</span></div>
+        <div class="conf-icon-item"><i class="fas fa-heart-pulse"></i><span>Your Wellbeing First</span></div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ════════════════ TESTIMONIALS ════════════════ -->
+<section id="testimonials">
+
+  <div class="testis-hero">
+    <div class="section-tag" style="justify-content:center;color:var(--gold);">Real Stories</div>
+    <h1>Lives <em>Transformed</em> at Nova Care</h1>
+    <p>Healing is possible — and these voices remind us why we show up every single day.</p>
+  </div>
+
+  <!-- Mental Health Stats -->
+  <div class="mh-stats">
+    <div class="mh-stats-inner">
+      <h2>Mental Health in Africa — The Reality</h2>
+      <p class="sub">Understanding the scale of the crisis is the first step toward breaking the stigma.</p>
+      <div class="stats-row">
+        <div class="stat-box">
+          <div class="big">1 in 4</div>
+          <div class="desc">People globally will experience a mental health condition in their lifetime</div>
+        </div>
+        <div class="stat-box">
+          <div class="big">90%</div>
+          <div class="desc">Of people with mental health conditions in Africa receive no treatment at all</div>
+        </div>
+        <div class="stat-box">
+          <div class="big">70%</div>
+          <div class="desc">Of Nigerians with depression never seek help due to stigma and lack of access</div>
+        </div>
+        <div class="stat-box">
+          <div class="big">3×</div>
+          <div class="desc">More likely to recover when professional therapy begins within the first year</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reviews -->
+  <div class="reviews-section">
+    <div class="reviews-inner">
+      <div class="section-tag" style="color:var(--gold);">Testimonials</div>
+      <h2 class="section-heading" style="color:var(--white);">Voices That <em style="color:var(--lav2);">Inspire Us</em></h2>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Nova Care gave me back myself. I walked in broken and left discovering a strength I never knew I had. I am forever grateful."</blockquote>
+          <div class="rev-author"><div class="rev-av">A</div><div><div class="rev-name">Adaeze O.</div><div class="rev-role">Mental Health Therapy · Lagos</div></div></div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"My husband and I were on the edge of divorce. After just four sessions, we found each other again. Nova Care literally saved our marriage."</blockquote>
+          <div class="rev-author"><div class="rev-av">C</div><div><div class="rev-name">Chioma & Emeka B.</div><div class="rev-role">Marriage Counselling · Abuja</div></div></div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"I never thought therapy was for someone like me. But Nova Care felt so human, so warm. I finally feel like myself again."</blockquote>
+          <div class="rev-author"><div class="rev-av">T</div><div><div class="rev-name">Tunde F.</div><div class="rev-role">Anxiety & Depression · Online</div></div></div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Losing my mother was devastating. Nova Care walked me through grief with so much warmth. I still carry her — but now I carry peace too."</blockquote>
+          <div class="rev-author"><div class="rev-av">N</div><div><div class="rev-name">Ngozi A.</div><div class="rev-role">Grief Counselling · Port Harcourt</div></div></div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Our family was unravelling. Nova Care helped us see each other through new eyes — with patience, with love. We are whole again."</blockquote>
+          <div class="rev-author"><div class="rev-av">K</div><div><div class="rev-name">The Kelechi Family</div><div class="rev-role">Family Therapy · Enugu</div></div></div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Being in the UK, I needed a therapist who understood my roots. Nova Care's online sessions were professional, private, and life-changing."</blockquote>
+          <div class="rev-author"><div class="rev-av">D</div><div><div class="rev-name">Damilola S.</div><div class="rev-role">Trauma Therapy · Online (UK)</div></div></div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"After years of carrying childhood trauma silently, I finally found someone who understood. Healing is real. Nova Care proved that to me."</blockquote>
+          <div class="rev-author"><div class="rev-av">E</div><div><div class="rev-name">Emeka T.</div><div class="rev-role">Trauma Therapy · Lagos</div></div></div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"I came in not believing therapy could help anxiety like mine. Three months later, I barely recognise my old self — in the best possible way."</blockquote>
+          <div class="rev-author"><div class="rev-av">F</div><div><div class="rev-name">Fatima A.</div><div class="rev-role">Anxiety · Abuja</div></div></div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Nova Care doesn't just offer therapy — they offer transformation. From booking to the last session, I felt seen, respected, and truly cared for."</blockquote>
+          <div class="rev-author"><div class="rev-av">O</div><div><div class="rev-name">Oluwaseun M.</div><div class="rev-role">Mental Health Therapy · Online</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tips -->
+  <div class="tips-section">
+    <div class="tips-inner">
+      <div class="section-tag" style="color:var(--gold);">Wellness Tips</div>
+      <h2>Small Steps Toward <em style="font-style:italic;color:var(--lav2);">Big Healing</em></h2>
+      <p class="sub">Simple, evidence-backed practices to support your mental wellbeing between sessions.</p>
+      <div class="tips-grid">
+        <div class="tip-card">
+          <div class="tip-num">01</div>
+          <h4>Name What You Feel</h4>
+          <p>Research shows that simply naming an emotion — "I feel anxious," not "I feel bad" — reduces its intensity. Emotional literacy is the first act of healing.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-num">02</div>
+          <h4>Protect Your Sleep</h4>
+          <p>Sleep is when the brain processes emotion and stores memory. Prioritising 7–9 hours isn't laziness — it is one of the most powerful mental health tools you have.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-num">03</div>
+          <h4>Move Your Body Daily</h4>
+          <p>Even 20 minutes of walking increases serotonin and reduces cortisol. You don't need a gym — you need movement, sunlight, and breath.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-num">04</div>
+          <h4>Set Gentle Boundaries</h4>
+          <p>Saying no is an act of self-respect, not selfishness. Healthy boundaries protect your energy and communicate your needs with dignity.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-num">05</div>
+          <h4>Journal Without Judgement</h4>
+          <p>Write freely — without editing or judging. Externalising your thoughts on paper reduces mental load and helps you spot patterns in your emotions.</p>
+        </div>
+        <div class="tip-card">
+          <div class="tip-num">06</div>
+          <h4>Ask for Help Boldly</h4>
+          <p>Seeking support is one of the bravest things a person can do. Vulnerability is not weakness — it is the foundation of genuine human connection.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ -->
+  <div class="faq-section">
+    <div class="faq-inner">
+      <div class="section-tag" style="justify-content:center;color:var(--gold);">FAQ</div>
+      <h2>Questions We Get <em style="font-style:italic;color:var(--lav2);">A Lot</em></h2>
+      <p class="sub">If your question isn't here, reach us on WhatsApp — we're always happy to help.</p>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">How do I know if I need therapy? <i class="fas fa-plus"></i></button>
+        <div class="faq-a"><p>If your emotions, thoughts, or behaviours are affecting your quality of life, relationships, or ability to function — that's reason enough. Therapy isn't only for crisis. It's also for growth, clarity, and building a better relationship with yourself.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Is everything I share confidential? <i class="fas fa-plus"></i></button>
+        <div class="faq-a"><p>Absolutely. Everything shared in a Nova Care session is completely private and protected by professional ethics. Nothing leaves the session without your explicit consent. Your story belongs to you alone.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">How long does therapy take? <i class="fas fa-plus"></i></button>
+        <div class="faq-a"><p>There's no single answer — therapy is as individual as the person in it. Some clients find meaningful relief in 6–8 sessions. Others benefit from longer-term support. We assess this together and adjust as you grow.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Can I do sessions online from abroad? <i class="fas fa-plus"></i></button>
+        <div class="faq-a"><p>Yes — absolutely. Many of our clients are Nigerians based in the UK, US, Canada, and Europe. Online sessions are just as effective as in-person, and we make the process smooth and simple from booking to session.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">What happens in the first session? <i class="fas fa-plus"></i></button>
+        <div class="faq-a"><p>Your first session is a calm, welcoming conversation. We'll gently explore what brings you in, what you're hoping for, and begin shaping a plan that fits your life. There's no pressure — you lead the pace.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">Do you work with couples and families together? <i class="fas fa-plus"></i></button>
+        <div class="faq-a"><p>Yes. We offer joint sessions for couples and family therapy sessions that include multiple members. We also work with individuals separately within a couples or family context where helpful. Flexibility is key to how we work.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA Banner -->
+  <div class="cta-banner">
+    <h2>Your Healing Begins With<br>One <em style="font-style:italic;">Brave Step</em></h2>
+    <p>You've read the stories. You've seen what's possible. Now it's your turn. Book your first session today — confidential, compassionate, and completely yours.</p>
+    <button class="btn-primary" onclick="showSection('booking')"><i class="fas fa-calendar-check"></i> Book My Session Now</button>
+  </div>
+
+</section>
+
+<!-- ════════════════ BOOKING ════════════════ -->
+<section id="booking">
+  <div class="booking-page">
+    <div class="booking-left">
+      <div class="section-tag">Book a Session</div>
+      <h1>Take the First <em>Step Toward Healing</em></h1>
+      <p>Fill in the booking form and your details will be sent directly to our WhatsApp. We'll confirm your session promptly — no long calls, no complicated process. Just healing, made simple.</p>
+      <div class="booking-features">
+        <div class="bf-item"><div class="bf-icon"><i class="fas fa-lock"></i></div><span>100% confidential — your privacy is always protected</span></div>
+        <div class="bf-item"><div class="bf-icon"><i class="fas fa-video"></i></div><span>Available online and in-person across Nigeria</span></div>
+        <div class="bf-item"><div class="bf-icon"><i class="fas fa-clock"></i></div><span>Flexible scheduling — sessions that fit your life</span></div>
+        <div class="bf-item"><div class="bf-icon"><i class="fab fa-whatsapp"></i></div><span>Instant confirmation via WhatsApp DM</span></div>
+        <div class="bf-item"><div class="bf-icon"><i class="fas fa-globe"></i></div><span>Diaspora clients welcome — international online sessions</span></div>
+      </div>
+    </div>
+    <div class="booking-right">
+      <div class="booking-form-wrap">
+        <h2>Book Your <em style="font-style:italic;color:var(--accent);">Session</em></h2>
+        <p class="sub">All fields marked are required. We'll confirm via WhatsApp shortly after.</p>
+        <div class="form-row">
+          <div class="form-group"><label>First Name</label><input type="text" id="fname" placeholder="e.g. Adaeze"/></div>
+          <div class="form-group"><label>Last Name</label><input type="text" id="lname" placeholder="e.g. Okonkwo"/></div>
+        </div>
+        <div class="form-group"><label>Phone Number</label><input type="tel" id="phone" placeholder="+234 800 000 0000"/></div>
+        <div class="form-group">
+          <label>Service Needed</label>
+          <select id="service">
+            <option value="">— Select a service —</option>
+            <option>Marriage Counselling</option>
+            <option>Mental Health Therapy</option>
+            <option>Grief Counselling</option>
+            <option>Family Therapy</option>
+            <option>Anxiety & Depression</option>
+            <option>Trauma Therapy</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Session Type</label>
+          <select id="stype">
+            <option value="">— In-Person or Online? —</option>
+            <option>In-Person</option>
+            <option>Online (Video Call)</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Preferred Date & Time</label><input type="datetime-local" id="datetime"/></div>
+        <div class="form-group"><label>Brief Note (Optional)</label><textarea id="note" placeholder="Tell us a little about what you'd like support with — only share what you're comfortable with."></textarea></div>
+        <button class="wa-btn" onclick="sendToWhatsApp()"><i class="fab fa-whatsapp" style="font-size:1.3rem;"></i> Send Booking via WhatsApp</button>
+        <p class="form-note"><i class="fas fa-lock"></i> Your information is private and will only be used to confirm your session.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════ FOOTER ════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="logo" href="#" onclick="showSection('home');return false;">Nova<span>Care</span></a>
+        <p>A safe, compassionate space for healing, growth, and transformation. Professional counselling and therapy — online and in-person across Nigeria and beyond.</p>
+        <div class="social-icons">
+          <a href="https://wa.me/" target="_blank" class="soc-icon wa"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://instagram.com" target="_blank" class="soc-icon ig"><i class="fab fa-instagram"></i></a>
+          <a href="https://facebook.com" target="_blank" class="soc-icon fb"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://twitter.com" target="_blank" class="soc-icon tw"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://tiktok.com" target="_blank" class="soc-icon tt"><i class="fab fa-tiktok"></i></a>
+          <a href="https://youtube.com" target="_blank" class="soc-icon yt"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Pages</h5>
+        <ul>
+          <li><a href="#" onclick="showSection('home');return false;">Home</a></li>
+          <li><a href="#" onclick="showSection('about');return false;">About Us</a></li>
+          <li><a href="#" onclick="showSection('services');return false;">Our Services</a></li>
+          <li><a href="#" onclick="showSection('testimonials');return false;">Testimonials</a></li>
+          <li><a href="#" onclick="showSection('booking');return false;">Book a Session</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#" onclick="showSection('services');return false;">Marriage Counselling</a></li>
+          <li><a href="#" onclick="showSection('services');return false;">Mental Health Therapy</a></li>
+          <li><a href="#" onclick="showSection('services');return false;">Grief Counselling</a></li>
+          <li><a href="#" onclick="showSection('services');return false;">Family Therapy</a></li>
+          <li><a href="#" onclick="showSection('services');return false;">Anxiety & Depression</a></li>
+          <li><a href="#" onclick="showSection('services');return false;">Trauma Therapy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Nova Care. All rights reserved.</p>
+      <p>Built by Stephen Opara — Web Developer</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+function showSection(id){
+  document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));
+  const el=document.getElementById(id);
+  if(el){el.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
+}
+function toggleMenu(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+window.addEventListener('scroll',()=>{
+  document.getElementById('navbar').classList.toggle('scrolled',window.scrollY>20);
+});
+function toggleFaq(btn){
+  const item=btn.parentElement;
+  const wasOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!wasOpen)item.classList.add('open');
+}
+function sendToWhatsApp(){
+  const fname=document.getElementById('fname').value.trim();
+  const lname=document.getElementById('lname').value.trim();
+  const phone=document.getElementById('phone').value.trim();
+  const service=document.getElementById('service').value;
+  const stype=document.getElementById('stype').value;
+  const dt=document.getElementById('datetime').value;
+  const note=document.getElementById('note').value.trim();
+  if(!fname||!lname||!phone||!service||!stype){
+    alert('Please fill in all required fields before submitting.');return;
+  }
+  const msg=`Hello Nova Care! 👋\n\nI'd like to book a session.\n\n*Name:* ${fname} ${lname}\n*Phone:* ${phone}\n*Service:* ${service}\n*Session Type:* ${stype}\n*Preferred Date/Time:* ${dt||'To be confirmed'}\n*Note:* ${note||'N/A'}\n\nKindly confirm my booking. Thank you!`;
+  window.open(`https://wa.me/2348000000000?text=${encodeURIComponent(msg)}`,'_blank');
+}
+</script>
+</body>
+</html>
